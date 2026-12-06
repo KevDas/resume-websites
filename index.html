@@ -20,6 +20,13 @@
       line-height: 1.6;
     }
 
+    header nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem 1rem;
+    }
+
     h1, h2, h3 { line-height: 1.25; }
 
     hr {
@@ -38,10 +45,11 @@
   <a class="skip" href="#content">Skip to content</a>
 
   <header>
-    <nav aria-label="Contact">
-      <a href="mailto:kevdasrath@gmail.com">Gmail</a> ·
-      <a href="https://www.linkedin.com/in/kevindasrath" target="_blank" rel="noreferrer">LinkedIn</a> ·
+    <nav id="links" aria-label="Contact and resume">
+      <a href="mailto:kevdasrath@gmail.com">Gmail</a>
+      <a href="https://www.linkedin.com/in/kevindasrath" target="_blank" rel="noreferrer">LinkedIn</a>
       <a href="https://github.com/KevDas" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="./Kevin%20Dasrath%20Resume.pdf">Resume PDF</a>
     </nav>
   </header>
 
@@ -90,10 +98,6 @@
       <h3>University of Central Florida — B.S. Computer Science</h3>
       <p>Jan 2023 — Present · GPA: 3.72 · Expected graduation: May 2027</p>
     </section>
-
-    <hr>
-
-    <p id="links"><a href="./Kevin%20Dasrath%20Resume.pdf">Resume PDF</a></p>
   </main>
 </body>
 </html>
