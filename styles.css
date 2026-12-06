@@ -17,17 +17,6 @@
 
   --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
   --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-
-  color-scheme: light dark;
-}
-
-html[data-theme="dark"]{
-  --bg: #0b0d10;
-  --fg: #f3f5f7;
-  --muted: rgba(243,245,247,0.66);
-  --hairline: rgba(243,245,247,0.14);
-  --soft: rgba(243,245,247,0.08);
-  --card: rgba(243,245,247,0.06);
 }
 
 *{ box-sizing: border-box; }
@@ -82,32 +71,6 @@ body{
   align-items: center;
   justify-content: space-between;
   padding: var(--space-3) 0;
-}
-
-.theme-toggle{
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  border: 1px solid var(--soft);
-  background: transparent;
-  color: var(--muted);
-  padding: 8px 10px;
-  border-radius: 999px;
-  cursor: pointer;
-}
-.theme-toggle:hover{
-  color: var(--fg);
-  background: var(--card);
-}
-.theme-dot{
-  width: 10px;
-  height: 10px;
-  border-radius: 999px;
-  border: 1px solid var(--hairline);
-  background: var(--bg);
-}
-.theme-label{
-  font-size: 13px;
 }
 
 .section{
@@ -217,23 +180,6 @@ h2{
   padding: 6px 10px;
   border-radius: 999px;
 }
-
-.footer{
-  border-top: 1px solid var(--soft);
-  padding: var(--space-4) 0 var(--space-5);
-  color: var(--muted);
-  font-size: 13px;
-}
-.linklike{
-  border: 0;
-  background: transparent;
-  color: var(--fg);
-  border-bottom: 1px solid var(--hairline);
-  cursor: pointer;
-  padding: 0;
-  font: inherit;
-}
-.linklike:hover{ border-bottom-color: transparent; }
 
 /* Responsive */
 @media (max-width: 720px){
