@@ -1,121 +1,93 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Kevin Dasrath — Resume / Portfolio" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kevin Dasrath — Resume">
   <title>Kevin Dasrath</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { color-scheme: light; }
 
-  <link rel="preload" href="./styles.css" as="style" />
-  <link rel="stylesheet" href="./styles.css" />
+    body {
+      max-width: 650px;
+      margin: 40px auto;
+      padding: 0 16px;
+      background: #fff;
+      color: #333;
+      font-size: 18px;
+      line-height: 1.6;
+    }
 
-  <link rel="icon" href="./assets/avatar.svg" type="image/svg+xml" />
+    h2, h3 { line-height: 1.25; }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #ccc;
+      margin: 1.5em 0;
+    }
+
+    .skip:not(:focus) {
+      position: absolute;
+      clip-path: inset(50%);
+    }
+  </style>
 </head>
-
 <body>
   <a class="skip" href="#content">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap header-grid">
-      <nav aria-label="Contact">
-        <a href="mailto:kevdasrath@gmail.com">Gmail</a> ·
-        <a href="https://www.linkedin.com/in/kevindasrath" target="_blank" rel="noreferrer">LinkedIn</a> ·
-        <a href="https://github.com/KevDas" target="_blank" rel="noreferrer">GitHub</a>
-      </nav>
-    </div>
+  <header>
+    <nav aria-label="Contact">
+      <a href="mailto:kevdasrath@gmail.com">Gmail</a> ·
+      <a href="https://www.linkedin.com/in/kevindasrath" target="_blank" rel="noreferrer">LinkedIn</a> ·
+      <a href="https://github.com/KevDas" target="_blank" rel="noreferrer">GitHub</a>
+    </nav>
   </header>
 
-  <main id="content" class="wrap">
-    <section id="about" class="section">
-      <h2>About</h2>
-      <p class="lede">Hi! My name's Kevin. I'm a student at the University of Central Florida studying Computer Science. I have passion for all things related to computers, including networking, software development, cloud engineering, and systems administration. I'm currently a support engineer at Kaseya for our BCDR line of products, which assist partners with protecting their data in the event of disaster scenarios. Please feel free to explore this website and my resume to learn more about me! 
-      </p>
+  <hr>
 
-      <div class="callouts">
-        <div class="callout">
-          <h3>Focus</h3>
-          <p>Cloud • Networking • Operating Systems</p>
-        </div>
-        <div class="callout">
-          <h3>Stack</h3>
-          <p>AWS • Linux • Node • React • C/C++ • Bash </p>
-        </div>
-        <div class="callout">
-          <h3>Location</h3>
-          <p>Orlando, FL</p>
-        </div>
-      </div>
+  <main id="content" tabindex="-1">
+    <section id="about">
+      <h2>About</h2>
+      <p>Hi! My name's Kevin. I'm a student at the University of Central Florida studying Computer Science. I have passion for all things related to computers, including networking, software development, cloud engineering, and systems administration. I'm currently a support engineer at Kaseya for our BCDR line of products, which assist partners with protecting their data in the event of disaster scenarios. Please feel free to explore this website and my resume to learn more about me!</p>
+      <p>
+        Focus: Cloud, networking, and operating systems<br>
+        Stack: AWS, Linux, Node, React, C/C++, and Bash<br>
+        Location: Orlando, FL
+      </p>
     </section>
 
-    <section id="experience" class="section">
+    <section id="experience">
       <h2>Experience</h2>
 
-      <ol class="timeline" aria-label="Experience Timeline">
+      <h3>Elite Support Engineer — Kaseya</h3>
+      <p>December 2025 — May 2026</p>
+      <ul>
+        <li>Owned cases for the highest-revenue partners, driving resolution with minimal handoff and executive-level visibility</li>
+        <li>Advised enterprise customers on architecture, best practices, and risk mitigation for large-scale backup and disaster recovery deployments</li>
+        <li>Triaged cases across multiple channels (phone, email, chat), ensuring expedient response times to clients</li>
+        <li>Performed root cause analysis using logs and system internals to identify replication and performance issues in production environments</li>
+      </ul>
+      <p>Skills: Linux, networking, troubleshooting, escalations, restore utilities, communication, and ZFS</p>
 
-        <li class="timeline-item">
-          <div class="time">December 2025 — May 2026</div>
-          <div class="card">
-            <div class="card-top">
-              <h3 class="role">Elite Support Engineer — Kaseya</h3>
-              <div class="meta">Linux • Networking • Troubleshooting</div>
-            </div>
-            <ul class="bullets">
-              <li>Owned cases for the highest-revenue partners, driving resolution with minimal handoff and executive-level visibility</li>
-              <li>Advised enterprise customers on architecture, best practices, and risk mitigation for large-scale backup and disaster recovery deployments</li>
-              <li>Triaged cases across multiple channels (phone, email, chat), ensuring expedient response times to clients</li>
-              <li>Performed root cause analysis using logs and system internals to identify replication and performance issues in production environments</li>
-            </ul>
-            <div class="chips">
-              <span class="chip">Escalations</span>
-              <span class="chip">Restore Utilities</span>
-              <span class="chip">Communication</span>
-              <span class="chip">ZFS</span>
-            </div>
-          </div>
-        </li>
-
-        <li class="timeline-item">
-          <div class="time">June 2025 — December 2025</div>
-          <div class="card">
-            <div class="card-top">
-              <h3 class="role">Support Engineer — Kaseya</h3>
-              <div class="meta">Linux • Networking • Troubleshooting</div>
-            </div>
-            <ul class="bullets">
-              <li>Utilized working knowledge of ZFS, operating systems, Bash, and networking to troubleshoot user issues</li>
-              <li>Led troubleshooting of hybrid and cloud-only BCDR architectures, analyzing failures across on-prem Linux appliances and cloud nodes</li>
-              <li>Supported SMB and iSCSI storage services hosted on backup appliances, resolving access, authentication, and connectivity issues</li>
-              <li>Diagnosed and resolved backup and replication failures involving Windows and Linux agents</li>
-            </ul>
-            <div class="chips">
-              <span class="chip">Linux</span>
-              <span class="chip">Bash</span>
-              <span class="chip">SMB</span>
-              <span class="chip">iSCSI</span>
-            </div>
-          </div>
-        </li>
-
-      </ol>
+      <h3>Support Engineer — Kaseya</h3>
+      <p>June 2025 — December 2025</p>
+      <ul>
+        <li>Utilized working knowledge of ZFS, operating systems, Bash, and networking to troubleshoot user issues</li>
+        <li>Led troubleshooting of hybrid and cloud-only BCDR architectures, analyzing failures across on-prem Linux appliances and cloud nodes</li>
+        <li>Supported SMB and iSCSI storage services hosted on backup appliances, resolving access, authentication, and connectivity issues</li>
+        <li>Diagnosed and resolved backup and replication failures involving Windows and Linux agents</li>
+      </ul>
+      <p>Skills: Linux, networking, troubleshooting, Bash, SMB, and iSCSI</p>
     </section>
 
-    <!-- NEW: Education section -->
-    <section id="education" class="section">
+    <section id="education">
       <h2>Education</h2>
-
-      <ol class="timeline" aria-label="Education Timeline">
-        <li class="timeline-item">
-          <div class="time">Jan 2023 — Present</div>
-          <div class="card">
-            <div class="card-top">
-              <h3 class="role">University of Central Florida — B.S. Computer Science</h3>
-              <div class="meta">GPA: 3.72 • Expected Graduation: May 2027</div>
-            </div>
-            </div>
-          </div>
-        </li>
-      </ol>
+      <h3>University of Central Florida — B.S. Computer Science</h3>
+      <p>Jan 2023 — Present · GPA: 3.72 · Expected graduation: May 2027</p>
     </section>
+
+    <hr>
 
     <p id="links"><a href="./Kevin%20Dasrath%20Resume.pdf">Resume PDF</a></p>
   </main>
