@@ -84,51 +84,6 @@ body{
   padding: var(--space-3) 0;
 }
 
-.identity{
-  display: flex;
-  gap: var(--space-3);
-  align-items: center;
-  min-width: 0;
-}
-.avatar{
-  border-radius: 999px;
-  border: 1px solid var(--soft);
-  background: var(--card);
-}
-.name{
-  font-size: 18px;
-  letter-spacing: -0.01em;
-  margin: 0;
-  line-height: 1.1;
-}
-.tagline{
-  margin: 2px 0 0 0;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.header-actions{
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-}
-
-.nav{
-  display: flex;
-  gap: 14px;
-}
-.nav a{
-  color: var(--muted);
-  text-decoration: none;
-  font-size: 13px;
-  padding: 8px 10px;
-  border-radius: 10px;
-}
-.nav a:hover{
-  color: var(--fg);
-  background: var(--card);
-}
-
 .theme-toggle{
   display: inline-flex;
   align-items: center;
@@ -153,32 +108,6 @@ body{
 }
 .theme-label{
   font-size: 13px;
-}
-
-.hero{
-  padding: var(--space-5) 0 var(--space-4);
-}
-.hero-links{
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.pill{
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 13px;
-  padding: 10px 12px;
-  border-radius: 999px;
-  border: 1px solid var(--soft);
-  text-decoration: none;
-  color: var(--muted);
-  background: var(--card);
-}
-.pill:hover{
-  color: var(--fg);
-  border-color: var(--hairline);
 }
 
 .section{
@@ -289,28 +218,6 @@ h2{
   border-radius: 999px;
 }
 
-.link-list{
-  display: grid;
-  gap: 10px;
-}
-.row{
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border: 1px solid var(--soft);
-  background: var(--card);
-  border-radius: 12px;
-  padding: 12px 14px;
-  color: var(--fg);
-  text-decoration: none;
-}
-.row:hover{
-  border-color: var(--hairline);
-}
-.arrow{
-  color: var(--muted);
-}
-
 .footer{
   border-top: 1px solid var(--soft);
   padding: var(--space-4) 0 var(--space-5);
@@ -329,13 +236,8 @@ h2{
 .linklike:hover{ border-bottom-color: transparent; }
 
 /* Responsive */
-@media (max-width: 820px){
-  .nav{ display: none; }
-}
-
 @media (max-width: 720px){
   .wrap{ padding: 0 18px; }
-  .hero{ padding-top: 22px; }
   .callouts{ grid-template-columns: 1fr; }
   .timeline-item{ grid-template-columns: 1fr; }
   .time{ padding-top: 0; }
